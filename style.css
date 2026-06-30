@@ -1,0 +1,128 @@
+/* ---------------------HEADER ------------------------*/  
+    header {
+        background-image: url("background.png");
+        background-size: cover; /* -------------------- kahit mag-resize ang browser, sasakupin pa rin nito ang buong background*/
+        background-position: center; /*---------------- kapag niresize ang browser, yung gitna parin ang makikita habang nasstretch */
+        background-repeat: no-repeat; /*--------------- pinipigilan ang background image na maulit-ulit */
+        font-family:'Times New Roman', Times, serif;
+        color: white;   
+        padding: 20px;
+    }
+
+    nav{
+        background-color: rgb(1, 1, 66);
+        display: flex;
+        justify-content:space-around;
+        padding: 10px;
+        margin-top: 5px; /*space sa taas para di nakadikit sa header */
+    }
+
+    nav a{
+        color: white;
+        text-decoration: none;  /* -----------maglagay o magtanggal ng decoration sa text */
+    }
+
+
+
+/* ---------------------MAIN ------------------------*/ 
+     /* sa homepage to */
+    .home_article {
+    display: flex; /* ----------------ginagawang flex container, gagawing nasa iisang row lang yung nasa loob ng article na may class */
+    align-items: flex-start; /* ------nagsisismula sa taas, kapantay nung taas ng pic nakapwesto yung description */
+    gap: 20px;  /* -------------------space sa pagitan ng flex items, para di magkadikit yung image at description */
+    margin-bottom: 30px; /* ----------space to sa pagitan specifically sa baba ng articles */  
+    border-radius: 20px;  /* ---------para sa curve ng edge */
+    border-color: rgb(115, 192, 236);
+    background-color: rgb(115, 192, 236);
+    padding: 10px; /* ---------------------------top/bottom left/right ay 10px ang padding*/
+}
+
+    .home_article img {  /* ---------------pinipili lahat ng img na nasa ilalim ng may class="content" */
+        width: 150px; /*------------- pinagpaparepareho ang lapad ng img kase magkakaiba size nila */
+        height: 150px; /* ------------pinagpaparepareho ang taas ng img kase magkakaiba size nila */
+        object-fit: cover; /* --------para di masira ang proportion ng pic, di mastretch */
+    }
+
+    .description h3 {
+        margin-top: 0; /* ------------space to sa pagitan specifically sa taas ng articles, since 0 edi walang space */
+    }
+
+    .homesection {
+        background-color: rgb(0, 51, 80);
+        padding: 10px 20px; /* ---------------------------top/bottom=10 left/right=20 */
+        border-radius: 20px;
+    }
+
+    .homehead {
+        background-color: rgb(146, 198, 243);
+        border-radius: 20px; /* --------------------edge */
+    }
+
+
+/*ASIDE*/
+    aside {
+        background-color: rgb(116, 199, 238);
+        border-radius: 20px;  /*------------------- edge */
+        padding: 10px;
+    }
+
+    .aside_division {
+        background-color: rgb(193, 223, 236);
+        border-radius: 20px;  /*------------------- edge */
+        padding: 10px;
+    }
+
+    /* para maalis yung spaces */
+    h2, h3, h4, p {
+        margin: 0px;
+    }
+
+    /*sa part to ng articles page */
+    .articlepage {
+        margin-bottom: 20px; /*------- para may spaces after ng isang artcle para di halo halo tingnan */
+    }
+
+
+
+
+/* MAIN AT ASIDE */
+    .main_aside_division {
+        display: flex; /* inaayos ang layout ng elements para maging magkatabi */
+        gap: 15px;
+        align-items: flex-start;
+        margin:15px;
+    }
+
+    .home_main {
+        flex: 3; /* lapad ng layout */
+        padding: 5px;
+    }
+
+    .home_aside {
+        flex: 1;  /* lapad ng layout */
+        padding: 20px;
+    }
+
+
+
+
+/* ---------------------FOOTER ------------------------*/ 
+footer {
+    /*pang itsura ng per section para mas malinis tingnan */
+    display: flex;   /* ------------------ginagawang flexbox container tsaka para nasa iisang row ang laman*/
+    justify-content: space-around; /*-----para mafit yung lapad ng page, di nakasuksok lang sa isang side */
+    align-items: center; /* --------------para nasa gitna na ang content */
+    padding: 15px 0; /* ------------------parang space sa loob ng box, top at bottom is 15px, left right 0, ibigsabihin nakadikit ang element sa tabi pero taas at baa ay hindi*/
+
+    /*pang background ng footer*/
+    background-image: url("footerbg.png");
+     background-size: cover; /* -------------------- kahit mag-resize ang browser, sasakupin pa rin nito ang buong background*/
+        background-position: center; /*---------------- kapag niresize ang browser, yung gitna parin ang makikita habang nasstretch */
+        background-repeat: no-repeat; /*--------------- pinipigilan ang background image na maulit-ulit */
+    color: white;
+}   
+
+footer section {
+    flex: 1;    /* ----------------------pinapantay ang laki ng bawat section */
+    padding: 0 20px; /* -----------------space per section, top at bottom is 0, left at right ay 25 */
+}
